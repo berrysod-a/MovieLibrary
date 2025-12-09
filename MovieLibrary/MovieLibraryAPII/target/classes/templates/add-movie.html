@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Add Movie</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<header>Add Movie</header>
+
+<div class="container">
+    <form method="post" th:action="@{/add-movie}" th:object="${movie}">
+        <input th:field="*{title}" placeholder="Title" required />
+        <input th:field="*{poster}" placeholder="Poster URL" />
+        <input th:field="*{rating}" type="number" min="0" max="10" step="0.1" placeholder="Rating" />
+        <textarea th:field="*{description}" placeholder="Description"></textarea>
+        <button type="submit">Save</button>
+    </form>
+</div>
+</body>
+</html>

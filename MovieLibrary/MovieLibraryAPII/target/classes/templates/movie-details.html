@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title th:text="${movie.title}"></title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+<header th:text="${movie.title}"></header>
+
+<div class="container">
+    <img class="movie-poster" th:src="${movie.poster}">
+    <p><strong>Rating:</strong> <span th:text="${movie.rating}"></span>/10</p>
+    <p th:text="${movie.description}"></p>
+
+    <a href="/" class="btn">Back</a>
+</div>
+
+</body>
+</html>
